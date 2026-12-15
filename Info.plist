@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>91M Audio Check</string>
+	<key>CFBundleExecutable</key>
+	<string>AudioCheck91M</string>
+	<key>CFBundleIconFile</key>
+	<string>Track</string>
+	<key>CFBundleIdentifier</key>
+	<string>studio.foi.audiocheck91m</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>91M Audio Check</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>2.0</string>
+	<key>CFBundleVersion</key>
+	<string>10</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>13.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSDownloadsFolderUsageDescription</key>
+	<string>Read selected audio files and prepare separate, verified Resolve copies of Studio exports.</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSHumanReadableCopyright</key>
+	<string>91M  •  FOI Music</string>
+	<key>NSPrincipalClass</key>
+	<string>NSApplication</string>
+	<key>NSRemovableVolumesUsageDescription</key>
+	<string>Watch your selected SSD folder and save verified copies in FOI Resolve. Original audio is preserved.</string>
+</dict>
+</plist>
