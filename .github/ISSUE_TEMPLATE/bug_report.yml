@@ -1,0 +1,39 @@
+name: Report a bug
+description: Help reproduce a problem with a file check, prepared copy or watched folder.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report is public. Use generated audio locally and describe the result in text.
+        Omit personal identifiers, local paths, tokens, recordings, unreleased audio, presets, screenshots and unredacted reports.
+  - type: input
+    id: environment
+    attributes:
+      label: App version or commit, macOS version and Mac chip
+      placeholder: "Commit abc1234, macOS 15.5, M2"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: Include the input type, number of files and audio format if known. Use generic filenames.
+      placeholder: |
+        1. Start watching an empty test folder.
+        2. Add a ZIP containing three numbered 48 kHz stereo WAVs.
+        3. Wait for the check to finish.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+      description: Mention how often it happens. Include only the relevant error text with private details removed.
+    validations:
+      required: true

@@ -1,0 +1,34 @@
+name: Suggest a feature
+description: Propose a workflow improvement or ask for feedback before building it.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This request is public. Describe a fictional session in text.
+        Omit personal identifiers, local paths, tokens, recordings, unreleased audio, presets, screenshots and unredacted reports.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Which step slows you down or leads to mistakes?
+      placeholder: I have to check each stem separately to find one with a different sample rate.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What would make that step easier?
+      description: Describe the smallest useful change and where you would expect to see it.
+    validations:
+      required: true
+  - type: textarea
+    id: check
+    attributes:
+      label: How could we test the idea?
+      placeholder: With two 48 kHz WAVs and one 44.1 kHz WAV, I can identify the odd one from the list.
+  - type: checkboxes
+    id: collaboration
+    attributes:
+      label: Interested in helping?
+      options:
+        - label: I can test a proposed change.
+        - label: I would like to work on a pull request.
